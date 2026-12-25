@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ff3333">
+<title>IdiNafigYandex — Скоро</title>
+<style>
+*{box-sizing:border-box}
+:root{--red:#ff3333;--dark:#171717}
+body{
+ margin:0;
+ font-family:Arial,Helvetica,sans-serif;
+ background:#fff;
+ color:var(--dark);
+ overflow-x:hidden;
+}
+header{
+ height:76px;
+ display:flex;
+ align-items:center;
+ justify-content:space-between;
+ padding:0 7%;
+ border-bottom:1px solid #eee;
+}
+.logo{
+ font-size:25px;
+ font-weight:900;
+ letter-spacing:-1.5px;
+}
+.logo span{color:var(--red)}
+.header-tag{
+ background:#fff0f0;
+ color:var(--red);
+ padding:9px 16px;
+ border-radius:30px;
+ font-size:12px;
+ font-weight:bold;
+}
+main{
+ min-height:calc(100vh - 76px);
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ padding:65px 22px;
+ position:relative;
+ overflow:hidden;
+}
+.glow{
+ position:absolute;
+ width:440px;
+ height:440px;
+ background:#ff3333;
+ opacity:.07;
+ filter:blur(100px);
+ border-radius:50%;
+ top:15%;
+ left:50%;
+ transform:translateX(-50%);
+}
+.content{
+ position:relative;
+ z-index:1;
+ text-align:center;
+ max-width:850px;
+ animation:appear 1s ease;
+}
+.badge{
+ display:inline-flex;
+ align-items:center;
+ gap:8px;
+ padding:10px 17px;
+ border:1px solid #eee;
+ border-radius:30px;
+ font-size:13px;
+ color:#555;
+ margin-bottom:30px;
+}
+.dot{
+ width:8px;height:8px;
+ border-radius:50%;
+ background:var(--red);
+ box-shadow:0 0 12px #ff3333;
+ animation:pulse 1.5s infinite;
+}
+h1{
+ font-size:clamp(43px,9vw,100px);
+ line-height:.98;
+ letter-spacing:-6px;
+ margin:0;
+ font-weight:900;
+}
+h1 span{color:var(--red)}
+.subtitle{
+ color:#777;
+ font-size:18px;
+ line-height:1.6;
+ max-width:560px;
+ margin:27px auto;
+}
+.soon{
+ display:inline-block;
+ background:var(--red);
+ color:white;
+ font-size:15px;
+ font-weight:900;
+ letter-spacing:4px;
+ padding:17px 37px;
+ border-radius:17px;
+ box-shadow:0 12px 35px #ff333344;
+ margin-top:12px;
+ animation:float 3s ease-in-out infinite;
+}
+.project{
+ margin:65px auto 0;
+ max-width:650px;
+ padding:25px;
+ border:1px solid #eee;
+ border-radius:25px;
+ background:rgba(255,255,255,.8);
+ box-shadow:0 15px 50px #00000008;
+ backdrop-filter:blur(20px);
+}
+.project h2{
+ font-size:19px;
+ margin:0 0 10px;
+}
+.project p{
+ color:#888;
+ font-size:14px;
+ line-height:1.6;
+ margin:0;
+}
+footer{
+ text-align:center;
+ padding:25px;
+ color:#aaa;
+ font-size:12px;
+ border-top:1px solid #eee;
+}
+@keyframes appear{
+ from{opacity:0;transform:translateY(25px)}
+ to{opacity:1;transform:translateY(0)}
+}
+@keyframes pulse{
+ 50%{opacity:.35;transform:scale(.7)}
+}
+@keyframes float{
+ 50%{transform:translateY(-5px)}
+}
+@media(max-width:600px){
+ header{padding:0 20px;height:65px}
+ .logo{font-size:21px}
+ h1{letter-spacing:-3px}
+ .subtitle{font-size:16px}
+ .project{margin-top:50px}
+}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">Idi<span>Nafig</span>Yandex</div>
+ <div class="header-tag">НЕОФИЦИАЛЬНЫЙ ПРОЕКТ</div>
+</header>
+
+<main>
+ <div class="glow"></div>
+ <section class="content">
+  <div class="badge">
+   <span class="dot"></span>
+   Проект находится в разработке
+  </div>
+
+  <h1>Пошли<br><span>Яндекс</span><br>нафиг.</h1>
+
+  <p class="subtitle">
+   Новая жизнь для телевизора.
+   Собственная идея, собственная система,
+   никаких лишних ограничений.
+  </p>
+
+  <div class="soon">СКОРО</div>
+
+  <div class="project">
+   <h2>IdiNafigYandex OS</h2>
+   <p>
+    Проект кастомной системы для DEXP 24HEY1.
+    Сейчас изучаем аппаратную платформу и возможности устройства.
+    Разработка ещё впереди.
+   </p>
+  </div>
+ </section>
+</main>
+
+<footer>
+ IdiNafigYandex © 2026 · Независимый фан-проект.
+ Не связан с компанией Яндекс.
+</footer>
+
+</body>
+</html>
